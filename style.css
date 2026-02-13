@@ -1,0 +1,43 @@
+.container {
+    height:500px;
+    width:500px;
+    position:relative;
+    overflow: hidden;
+}
+
+img {
+    width:100%;
+    height:100%;
+}
+
+
+.text {
+    position:absolute;
+    top:0px;
+    left:0px;
+    transform:translateX(100%);
+    /* display:none; */
+    /* opacity:0; */
+    transition: all 1s linear 0s;
+    font-size: 2rem;
+    
+}
+
+.container:hover>.text {
+         display : block;
+         transform : translateX(0px);
+         opacity:1;
+
+}
+
+
+/* .text {
+    position:absolute;
+    top:0px;
+    left:0px;
+    transform:translateX(100%);
+    /* display:none; */
+    /* opacity:0; */
+    transition: all 1s linear 0s;
+    
+} */
